@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Interactive Website</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>Simple Interactive Website</h1>
+
+    <!-- Function 1: Greeting -->
+    <div class="box">
+        <h2>Greeting</h2>
+        <input type="text" id="nameInput" placeholder="Enter your name">
+        <button onclick="greetUser()">Greet Me</button>
+        <p id="greetingOutput"></p>
+    </div>
+
+    <!-- Function 2: Number Checker -->
+    <div class="box">
+        <h2>Number Checker</h2>
+        <input type="number" id="numberInput" placeholder="Enter a number">
+        <button onclick="checkNumber()">Check Number</button>
+        <p id="numberOutput"></p>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
